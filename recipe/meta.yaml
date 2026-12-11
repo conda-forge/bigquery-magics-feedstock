@@ -1,5 +1,5 @@
 {% set name = "bigquery-magics" %}
-{% set version = "0.15.2" %}
+{% set version = "0.15.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 86769b2d8b304d8d20bd1927e728660a7594160baee681dc639cecad9f7481e1
+  sha256: 2446a3905133adee668b1d483ee528f77f6992623110cc02168a6d83dc0d7508
 
 build:
   noarch: python
